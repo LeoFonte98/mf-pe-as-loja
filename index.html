@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MF Peças Automotivas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <div class="brand">MF Peças Automotivas</div>
+        <div class="sub">Campinas - SP</div>
+      </div>
+      <a class="btn btn-light" href="https://wa.me/5519995354522" target="_blank" rel="noreferrer">WhatsApp</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">Loja premium de peças eletrônicas automotivas</span>
+        <h1>Especialistas em módulos automotivos</h1>
+        <p>Peças testadas, atendimento rápido e catálogo profissional com preço visível e contato direto no WhatsApp.</p>
+        <div class="hero-badges">
+          <span>Peças testadas</span>
+          <span>Envio para todo Brasil</span>
+          <span>Suporte técnico</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-title">Categorias principais</div>
+        <div class="hero-cats">
+          <span>Air Bag</span>
+          <span>ABS</span>
+          <span>Módulos de Injeção</span>
+          <span>Painéis</span>
+          <span>Chaves</span>
+          <span>Cintas</span>
+          <span>Hard Disk</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section container">
+    <div class="section-head">
+      <h2>Buscar peças</h2>
+      <div class="filters">
+        <input id="search" type="text" placeholder="Buscar por código, nome ou marca" />
+        <select id="categoryFilter">
+          <option value="Todas">Todas as categorias</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="grid" id="productsGrid"></div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container admin-wrap">
+      <div class="panel">
+        <h2>Painel administrativo</h2>
+        <p class="muted">Usuário: <strong>admin</strong> | Senha: <strong>123456</strong></p>
+        <div id="loginBox">
+          <div class="form-grid">
+            <input id="adminUser" placeholder="Usuário" />
+            <input id="adminPass" type="password" placeholder="Senha" />
+          </div>
+          <button class="btn" id="loginBtn">Entrar</button>
+        </div>
+
+        <div id="adminBox" class="hidden">
+          <div class="form-grid">
+            <input id="name" placeholder="Nome da peça" />
+            <input id="code" placeholder="Código" />
+            <input id="brand" placeholder="Marca" />
+            <input id="price" type="number" placeholder="Preço" />
+            <input id="stock" type="number" placeholder="Estoque" />
+            <select id="category">
+              <option>Air Bag</option>
+              <option>ABS</option>
+              <option>Módulos de Injeção</option>
+              <option>Painéis de Instrumento</option>
+              <option>Chaves</option>
+              <option>Cintas</option>
+              <option>Hard Disk</option>
+            </select>
+            <input id="image" placeholder="Link da imagem (opcional)" />
+          </div>
+          <textarea id="description" placeholder="Descrição"></textarea>
+          <div class="actions">
+            <button class="btn" id="saveBtn">Salvar produto</button>
+            <button class="btn btn-light" id="logoutBtn">Sair</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Produtos cadastrados</h2>
+        <div id="adminProducts"></div>
+      </div>
+    </div>
+  </section>
+
+  <a class="floating-whatsapp" href="https://wa.me/5519995354522" target="_blank" rel="noreferrer">WhatsApp</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
